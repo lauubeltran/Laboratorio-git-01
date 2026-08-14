@@ -9,3 +9,5 @@
 ## 𝙰𝚙𝚛𝚎𝚗𝚍𝚒𝚎𝚗𝚍𝚘 💻🖱️
 - C++
 - Java
+## Sobre este repositorio
+- Este repositorio corresponde a la primera practica del laboratorio de ingeniería de software cuyo objetivo es familiarizarnos con el uso de esta herramienta de control de versiones y trabajo colaborativo, algo fundamental en el desarrollo de proyectos de software
