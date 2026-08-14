@@ -2,10 +2,10 @@
 ## 𝚂𝚘𝚋𝚛𝚎 𝚖í ☕︎
 - Mi nombre es Laura Geraldine Beltrán Cediel .✦ ݁˖
 - Tengo 19 años, vivo en cumaral meta y estudio **ingeniería de sistemas** en la Universidad de los llanos.
-###  🎨🖌️𝙰𝚕𝚐𝚞𝚗𝚘𝚜 𝚍𝚎 𝚖𝚒𝚜 𝚙𝚊𝚜𝚊𝚝𝚒𝚎𝚖𝚙𝚘𝚜✨🎧
+## 🎨🖌️𝙰𝚕𝚐𝚞𝚗𝚘𝚜 𝚍𝚎 𝚖𝚒𝚜 𝚙𝚊𝚜𝚊𝚝𝚒𝚎𝚖𝚙𝚘𝚜✨🎧
 - 🎮Videojuegos
 - Pintura ๋࣭ ⭑
 - 📌Series y películas
-### 𝙰𝚙𝚛𝚎𝚗𝚍𝚒𝚎𝚗𝚍𝚘 💻🖱️
+## 𝙰𝚙𝚛𝚎𝚗𝚍𝚒𝚎𝚗𝚍𝚘 💻🖱️
 - C++
 - Java
